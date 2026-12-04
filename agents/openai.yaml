@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频转公众号文章"
+  short_description: "按最终口播分段，配操作截图与单幅编号图，同步 Obsidian 和成品副本"
+  default_prompt: "用 $video-to-wechat-article 把这期的最终口播和成片整理成公众号图文，沿用我们之前的归档方式。"
